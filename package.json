@@ -27,7 +27,7 @@
     "@docusaurus/utils": "3.10.2",
     "@types/react": "19.2.17",
     "chrome-launcher": "1.2.2",
-    "lighthouse": "13.6.0",
+    "lighthouse": "13.9.1",
     "pagefind": "1.5.2",
     "typescript": "5.9.3",
     "yaml": "2.8.3"
